@@ -1,4 +1,4 @@
-name: Build MiniClock APK
+name: Build 0'clockvity APK
 
 on:
   push:
@@ -12,7 +12,7 @@ jobs:
       - uses: actions/checkout@v4
 
       - name: Unzip project
-        run: unzip -o MiniClock-widget-project-v2.zip
+        run: unzip -o 0clockvity-widget-project.zip
 
       - name: Set up JDK 17
         uses: actions/setup-java@v4
@@ -31,5 +31,5 @@ jobs:
       - name: Upload APK Artifact
         uses: actions/upload-artifact@v4
         with:
-          name: MiniClock-release-apk
+          name: 0clockvity-release-apk
           path: app/build/outputs/apk/release/*.apk
